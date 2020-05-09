@@ -1,4 +1,5 @@
 * Code quality:
+[wiki](https://github.com/vikrantsingh29/KnowledgeBase/wiki)
 [slides](https://github.com/vikrantsingh29/KnowledgeBase)
 * Git:
 [wiki](https://github.com/G0URAB/KnowledgeBase/wiki/git),
