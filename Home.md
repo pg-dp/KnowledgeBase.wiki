@@ -10,6 +10,6 @@
 [wiki](https://github.com/akumar51/KnowledgeBase/wiki),
 [code + slides](https://github.com/akumar51/KnowledgeBase/tree/master/code/testing)
 * Webservices:
-[wiki](https://github.com/Aamir-Developer/KnowledgeBase/wiki),
+[wiki](https://github.com/pg-dp/KnowledgeBase/wiki/webservices),
 [code](https://github.com/Aamir-Developer/KnowledgeBase/tree/master/code/webservices)
 
