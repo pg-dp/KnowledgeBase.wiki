@@ -2,7 +2,7 @@
 [wiki](https://github.com/vikrantsingh29/KnowledgeBase/wiki),
 [slides](https://github.com/vikrantsingh29/KnowledgeBase)
 * Git:
-[wiki](https://github.com/G0URAB/KnowledgeBase/wiki/git),
+[wiki](https://github.com/pg-dp/KnowledgeBase/wiki/git),
 [slides](https://github.com/G0URAB/KnowledgeBase/tree/master/code/git)
 * Streams:
 [wiki](https://github.com/pg-dp/KnowledgeBase/wiki/streams)
