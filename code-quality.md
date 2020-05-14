@@ -9,6 +9,8 @@
   https://medium.com/devgurus/continuous-code-quality-and-automated-code-review-tools-aa911dd1b263
 * 14 BEST Code Review Tools in 2020 [Static Code Analysis]  
   https://www.guru99.com/code-review-tools.html
+* Comparison of Automated Code Review Tools: Codebeat, Codacy, Codeclimate and Scrutinizer  
+  https://www.netguru.com/blog/comparison-automated-code-review-tools-codebeat-codacy-codeclimate-scrutinizer
 
 ### Misc
 
