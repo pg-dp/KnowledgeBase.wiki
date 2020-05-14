@@ -7,6 +7,8 @@
 
 * Continuous code quality and automated code review tools  
   https://medium.com/devgurus/continuous-code-quality-and-automated-code-review-tools-aa911dd1b263
+* 14 BEST Code Review Tools in 2020 [Static Code Analysis]  
+  https://www.guru99.com/code-review-tools.html
 
 ### Misc
 
