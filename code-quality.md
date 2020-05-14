@@ -5,4 +5,4 @@
 
 ### Misc
 
-* More info: https://github.com/vikrantsingh29/KnowledgeBase/wiki
+* More info: https://github.com/vikrantsingh29/KnowledgeBase/wiki/Some-useful-links-for-reading-about-code-quality
