@@ -16,8 +16,8 @@
 
 Welcome to the KnowledgeBase wiki for Testing!
 
-* [JUnit](https://youtu.be/2E3WqYupx7c)
-* [JUnit Tutorial](https://www.tutorialspoint.com/junit/junit_test_framework.htm)
+* [JUnit Youtube tutorial](https://youtu.be/2E3WqYupx7c)
+* [JUnit tutorial](https://www.tutorialspoint.com/junit/junit_test_framework.htm)
 * [Test Driven Development](http://www.agiledata.org/essays/tdd.html)
 * [Test Driven Development Blog](https://www.agilealliance.org/glossary/tdd/#q=~(infinite~false~filters~(postType~(~'page~'post~'aa_book~'aa_event_session~'aa_experience_report~'aa_glossary~'aa_research_paper~'aa_video)~tags~(~'tdd))~searchTerm~'~sort~false~sortDirection~'asc~page~1))
 * [Tips for writing good Test cases](https://stormpath.com/blog/7-tips-writing-unit-tests-java)
