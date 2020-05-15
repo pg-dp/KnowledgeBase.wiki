@@ -1,6 +1,6 @@
 * Code quality:
 [wiki](https://github.com/pg-dp/KnowledgeBase/wiki/code-quality),
-[slides](https://github.com/vikrantsingh29/KnowledgeBase)
+[PDF + slides](https://github.com/vikrantsingh29/KnowledgeBase)
 * Git:
 [wiki](https://github.com/pg-dp/KnowledgeBase/wiki/git),
 [slides](https://github.com/G0URAB/KnowledgeBase/tree/master/code/git)
