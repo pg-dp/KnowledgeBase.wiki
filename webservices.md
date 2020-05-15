@@ -1,10 +1,10 @@
+Resources link to spring and spring boot framework:
 * Spring Initializr  
   https://start.spring.io/
 * Serving Web Content with Spring MVC  
   https://spring.io/guides/gs/serving-web-content/
 * Using Spring Boot without the Parent POM  
-https://docs.spring.io/spring-boot/docs/current/reference/html/using-spring-boot.html#using-boot-maven-without-a-
-Resources link to spring and spring boot framework:
+  https://docs.spring.io/spring-boot/docs/current/reference/html/using-spring-boot.html#using-boot-maven-without-a-
 * Spring-Boot Official Documentation
   https://spring.io/projects/spring-boot
 * Spring framework Official Documentation
