@@ -38,3 +38,4 @@ Welcome to the KnowledgeBase wiki for Testing!
 3. **10 good habits that will help keep your code clean by Micheal Toppa**- https://www.youtube.com/watch?v=UjhX2sVf0eg
 4. **Google Java Style Guide**-  https://google.github.io/styleguide/javaguide.html#s6.1-override-annotation
 5. **Clean Code Developer** - https://clean-code-developer.com/
+6. **Better Java** - https://github.com/cxxr/better-java
