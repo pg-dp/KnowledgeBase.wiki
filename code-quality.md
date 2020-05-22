@@ -11,21 +11,6 @@
   https://www.guru99.com/code-review-tools.html
 * Comparison of Automated Code Review Tools: Codebeat, Codacy, Codeclimate and Scrutinizer  
   https://www.netguru.com/blog/comparison-automated-code-review-tools-codebeat-codacy-codeclimate-scrutinizer
-
-### Testing 
-
-Welcome to the KnowledgeBase wiki for Testing!
-
-* [JUnit Youtube tutorial](https://youtu.be/2E3WqYupx7c)
-* [JUnit tutorial](https://www.tutorialspoint.com/junit/junit_test_framework.htm)
-* [Test Driven Development](http://www.agiledata.org/essays/tdd.html)
-* [Test Driven Development Blog](https://www.agilealliance.org/glossary/tdd/#q=~(infinite~false~filters~(postType~(~'page~'post~'aa_book~'aa_event_session~'aa_experience_report~'aa_glossary~'aa_research_paper~'aa_video)~tags~(~'tdd))~searchTerm~'~sort~false~sortDirection~'asc~page~1))
-* [Tips for writing good Test cases](https://stormpath.com/blog/7-tips-writing-unit-tests-java)
-* [how-to-write-junit-tests](https://objectpartners.com/2010/12/21/how-to-write-junit-tests/)
-* [Java Test and Test coverage](https://medium.com/capital-one-tech/improve-java-code-with-unit-tests-and-jacoco-b342643736ed)
-* [Jacoco for test coverage](https://www.codeproject.com/articles/832744/getting-started-with-code-coverage-by-jacoco)
-* [Test Coverage with Intellij](https://www.youtube.com/watch?v=QDFI19lj4OM)
-
 ### Java Constants
 1. **Java Constants** - https://www.edureka.co/blog/what-is-java-constant/
 
