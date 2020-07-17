@@ -24,3 +24,6 @@
 4. **Google Java Style Guide**-  https://google.github.io/styleguide/javaguide.html#s6.1-override-annotation
 5. **Clean Code Developer** - https://clean-code-developer.com/
 6. **Better Java** - https://github.com/cxxr/better-java
+
+### PDF
+https://github.com/pg-dp/KnowledgeBase/blob/master/Code%20quality%20Vikrant%20Singh.pdf
